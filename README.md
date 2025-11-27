@@ -31,5 +31,5 @@ The platform connects **job seekers**, **employers**, and **system administrator
 
 ---
 
-## 🗂️ Project Structure
+
 
